@@ -30,8 +30,6 @@ Use exactly this schema and field names:
     "top_attractions": ["string", "string", "string"],
     "sample_itinerary": [
         {"day1": 1, "plan": "string"},
-        {"day1": 2, "plan": "string"},
-        {"day1": 3, "plan": "string"}
     ],
     "estimated_budget_eur": { "low": number, "mid": number, "high": number },
     "local_tips": ["string", "string"]
