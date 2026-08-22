@@ -16,7 +16,7 @@ const client = new OpenAI({
 connectDB();
 
 const corsOptions = {
-    origin: ["https://travel-agent-frontend-pi.vercel.app", "http://localhost:5173"],
+    origin: ["https://triploom-pi.vercel.app", "http://localhost:5173"],
     credentials: true,
     optionSuccessStatus: 200,
 }
